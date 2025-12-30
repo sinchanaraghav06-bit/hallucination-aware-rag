@@ -1,0 +1,5 @@
+{
+  "name": "VeriGuard RAG",
+  "description": "A hallucination-aware Retrieval-Augmented Generation dashboard with real-time claim verification, citation tracking, and document intelligence.",
+  "requestFramePermissions": []
+}
